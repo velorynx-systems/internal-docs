@@ -1,0 +1,3 @@
+CEO: Rahul Narayanan
+Operations Manager: Kavya Iyer
+Security Engineer: Arjun Dev
